@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aditya | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #000;
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      width: 100%;
+      padding: 20px 50px;
+      position: fixed;
+      top: 0;
+      background: transparent;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    .logo span {
+      color: red;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+    }
+    .nav-links li {
+      margin-left: 20px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+    .nav-links a:hover {
+      color: red;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100vh;
+      padding: 0 10%;
+    }
+    .text-box {
+      max-width: 500px;
+    }
+    .text-box .role {
+      color: gray;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+    .text-box h1 {
+      font-size: 3rem;
+      margin-bottom: 5px;
+    }
+    .text-box h1 span {
+      color: red;
+    }
+    .text-box h2 {
+      font-size: 2rem;
+      font-weight: normal;
+    }
+    .image-box img {
+  max-width: 350px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+     .about {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 100px 10%;
+      gap: 50px;
+    }
+    .about .img-box img {
+      max-width: 300px;
+      border-radius: 10px;
+    }
+    .about .content {
+      max-width: 600px;
+    }
+    .about .content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+    .about .content p {
+      line-height: 1.6;
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+    .about .skills {
+      display: flex;
+      gap: 50px;
+    }
+    .about .skills ul {
+      list-style: none;
+    }
+    .about .skills li {
+      margin-bottom: 8px;
+    }
+    .about .skills li span {
+      color: red;
+      font-weight: bold;
+    }
+
+    .services {
+      padding: 100px 10%;
+      text-align: center;
+    }
+    .services h2 {
+      font-size: 2.5rem;
+      margin-bottom: 50px;
+    }
+    .service-cards {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: #111;
+      padding: 30px;
+      border-radius: 10px;
+      max-width: 300px;
+      text-align: left;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+    }
+    .card h3 {
+      margin-bottom: 10px;
+    }
+    .card p {
+      color: #ccc;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+    .card a {
+      text-decoration: none;
+      color: red;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero, .about {
+        flex-direction: column;
+        text-align: center;
+      }
+      .image-box img, .about .img-box img {
+        max-width: 250px;
+        margin-bottom: 20px;
+      }
+      .about .skills {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">Aditya<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Skills</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="text-box">
+      <p class="role">Web Developer</p>
+      <h1>Hi, I'm <span>Aditya</span></h1>
+      <h2>From India</h2>
+    </div>
+    <div class="image-box">
+      <img src="C:\Users\Admin\Downloads\adi photoroom-Photoroom.jpg" alt="Aditya">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="img-box">
+      <img src="about.png" alt="">
+    </div>
+    <div class="content">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate web developer with a love for creating clean, modern, and user-friendly interfaces.
+        My goal is to build digital experiences that are both visually appealing and highly functional.
+      </p>
+      <div class="skills">
+        <ul>
+          <li><span>Skills:</span></li>
+          <li>UI/UX Design</li>
+          <li>Web Development</li>
+          <li>App Development</li>
+        </ul>
+        <ul>
+          <li><span>Experience:</span></li>
+          <li>Designing Web/App interfaces</li>
+          <li>Building Android/iOS apps</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <h2>My Skills</h2>
+    <div class="service-cards">
+      <div class="card">
+        <ul>
+          <li><span><h3>Web Development:</h3></span></li>
+          <p>Html</p>
+          <p>Css</p>
+          <p>Javascript</p>
+        </ul>
+      </div>
+      <div class="card">
+        <ul>
+          <li><span><h3>UI/UX Design:</h3></span></li>
+          <p>Figma</p>
+          <p>Canva</p>
+          
+        </ul>
+      </div>
+      <div class="card">
+        <ul>
+          <li><span><h3>App development</h3></span></li>
+          <p>Flutter</p>
+          <p>React Native</p>
+          <p></p>
+        </ul>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="services" id="portfolio">
+    <h2>My Projects</h2>
+    <div class="service-cards">
+      <div class="card">
+        <h3>Spotify Clone</h3>
+        <p>
+          Developed a Spotify Clone using HTML, CSS, and JavaScript. This project replicates the core UI of the Spotify web player with features like a responsive layout, a dynamic progress bar, and interactive play/pause functionality for individual songs.
+        </p>
+        <a href="#"></a>
+      </div>
+      <div class="card">
+        <h3>Hair and Scalp Disease Detection System</h3>
+        <p>
+          This deep learning-based system classifies Alopecia, Folliculitis, and Psoriasis using image processing. It helps common users identify symptoms and provides an accessible early detection model.
+        </p>
+        <a href="#"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="services" id="contact">
+    <h2>Contact Me</h2>
+    <div style="display: flex; justify-content: space-between; flex-wrap: wrap; padding: 0 10%; text-align: left; gap: 40px;">
+      <!-- Contact Info -->
+      <div style="flex: 1; min-width: 250px;">
+        <p><strong>Email:</strong>adityagadhave286@gmail.com</p>
+        <p><strong>Phone:</strong>7249115602</p>
+        <div style="margin-top: 20px;">
+          <a href="#" style="color: white; margin-right: 10px;"></a>
+          <a href="#" style="color:
+
+          
+  <!-- Right: Contact Form -->
+    <div style="flex: 1; min-width: 300px;">
+      <form action="#" method="post" style="display: flex; flex-direction: column; gap: 15px;">
+        <input type="text" name="name" placeholder="Your Name" required style="padding: 10px; background: #333; border: none; color: white; border-radius: 5px;">
+        <input type="email" name="email" placeholder="Your Email" required style="padding: 10px; background: #333; border: none; color: white; border-radius: 5px;">
+        <textarea name="message" placeholder="Your Message" rows="5" required style="padding: 10px; background: #333; border: none; color: white; border-radius: 5px;"></textarea>
+        <button type="submit" style="padding: 10px; background: red; border: none; color: white; border-radius: 5px; font-weight: bold; cursor: pointer;">Submit</button>
+      </form>
+    </div>
+
+  </div>
+</section>
